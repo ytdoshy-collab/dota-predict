@@ -1,0 +1,15 @@
+*.tmp
+build.js
+page.js
+
+m/
+s/
+og/
+wl.json
+*.gz
+
+match/
+team/
+
+# ролики героев для драфта (deploy/heroes.py) — только на сервере
+heroes/
