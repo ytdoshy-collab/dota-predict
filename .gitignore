@@ -1,0 +1,12 @@
+*.tmp
+build.js
+page.js
+
+m/
+s/
+og/
+wl.json
+*.gz
+
+match/
+team/
